@@ -1,0 +1,27 @@
+---
+source: cairns/nix-release-determinate-3-10-1.md
+tags: [nix-ref-generated, nix-ref-manual, release-3-10-1]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> determinate 3.24.5-main.59ec5e4 release notes 3.10.1 -- * Based on upstream Nix 2.31.1.
+
+# Release 3.10.1 (2025-09-02)
+
+source: `/nix/store/4c1m52651zhm25g15gs4qm1s8zfq0l4r-source/doc/manual/source/release-notes-determinate/v3.10.1.md`
+
+# Release 3.10.1 (2025-09-02)
+
+* Based on [upstream Nix 2.31.1](../release-notes/rl-2.31.md).
+
+## What's Changed
+This release rebases Determinate Nix on upstream Nix 2.31.1.
+
+
+**Full Changelog**: [v3.10.0...v3.10.1](https://github.com/DeterminateSystems/nix-src/compare/v3.10.0...v3.10.1)
+
+## Related cairns
+
+- [[nix-reference]]

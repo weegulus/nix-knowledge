@@ -1,0 +1,106 @@
+---
+source: cairns/nix-pkgs-agdapackages-packages.md
+tags: [nix-ref-generated, nix-ref-noogle, pkgs-agdapackages-packages]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> pkgs.agdaPackages.packages -- packages pkgs.agdaPackages.packages Docs pulled from | This Revision | 16 minutes ago Applied 1 times Contribute Enhance the ecosystem with your expertise!
+
+# pkgs.agdaPackages.packages
+
+source: https://noogle.dev/f/pkgs/agdaPackages/packages/ (fetched 2026-12-08T03:55:41Z, noogle's nixpkgs master, not the pin this reference was generated from)
+
+### packages
+
+## pkgs.agdaPackages.packages
+
+Docs pulled from | This Revision | 16 minutes ago
+
+###### Applied 1 times
+
+Contribute
+
+Enhance the ecosystem with your expertise! Contribute to fill the gaps in documentation. Your input can make a difference.
+
+-
+
+Write API documentation for this function
+
+Learn how to write documentation
+
+-
+
+Improve position tracking
+
+Contribute to Noogle
+
+##### Noogle detected
+
+### Implementation
+
+The following is the current implementation of this function.
+
+```
+self:
+    let
+      inherit (self) callPackage;
+      inherit
+        (callPackage ../build-support/agda {
+          inherit Agda self;
+          inherit (pkgs.haskellPackages) ghcWithPackages;
+        })
+        withPackages
+        mkLibraryFile
+        mkDerivation
+        ;
+    in
+    {
+      inherit withPackages mkLibraryFile mkDerivation;
+
+      lib = lib.extend (
+        final: prev:
+        import ../build-support/agda/lib.nix {
+          lib = prev;
+          inherit Agda;
+        }
+      );
+
+      ${Agda.meta.mainProgram} = withPackages [ ];
+
+      standard-library = callPackage ../development/libraries/agda/standard-library { };
+
+      standard-library-classes = callPackage ../development/libraries/agda/standard-library-classes { };
+
+      standard-library-meta = callPackage ../development/libraries/agda/standard-library-meta { };
+
+      iowa-stdlib = callPackage ../development/libraries/agda/iowa-stdlib { };
+
+      agda-prelude = callPackage ../development/libraries/agda/agda-prelude { };
+
+      agda-categories = callPackage ../development/libraries/agda/agda-categories { };
+
+      agda2hs-base = callPackage ../development/libraries/agda/agda2hs-base { };
+
+      cubical = callPackage ../development/libraries/agda/cubical { };
+
+      cubical-mini = callPackage ../development/libraries/agda/cubical-mini { };
+
+      functional-linear-algebra = callPackage ../development/libraries/agda/functional-linear-algebra { };
+
+      agdarsec = callPackage ../development/libraries/agda/agdarsec { };
+
+      _1lab = callPackage ../development/libraries/agda/1lab { };
+
+      generics = callPackage ../development/libraries/agda/generics { };
+    }
+    // lib.optionalAttrs config.allowAliases {
+      generic = throw "agdaPackages.generic has been removed because it is unmaintained upstream and has been marked as broken since 2021. Consider using agdaPackages.generics instead."; # Added 2025-10-11
+    }
+
+```
+
+## Related cairns
+
+- [[nix-reference]]

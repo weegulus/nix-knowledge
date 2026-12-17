@@ -1,0 +1,22 @@
+# {{PROJECT_NAME}}
+
+Fill in the placeholders, delete this line, and save as `CLAUDE.md` in the project that uses the pack. Add your own voice, naming and workflow rules above or below the section that follows.
+
+## Memory: Cairn
+
+Notes about nix, NixOS and nix-derivatives live as cairns in `{{PACK_PATH}}/cairns/`. Run the tool as `python3 {{PACK_PATH}}/bin/cairn.py` (set `CAIRN_ROOT={{PACK_PATH}}` if you call it from elsewhere).
+
+Every time a topic comes up:
+
+1. `recall <topic>`: has this, or anything near it, been touched before?
+2. Read the cairns it returns. Check `status` and how old `verified` is. `migrated` means it came from another machine and has not been checked on this one.
+3. **Reground.** A cairn is a lead, not an answer. Verify the load-bearing parts against the real system before acting: read the option's source, run `nix eval`, check `nix --version`. If it names a file, flag or path, confirm it still exists.
+4. Apply it. If reality disagrees with the cairn, reality wins: fix the cairn.
+5. When you learn something new, write a cairn with the lesson **and the reason**, then `stamp` it so its origin is recorded.
+
+## Epistemics
+
+- Do not state how a tool, option or format behaves from memory when the answer is load-bearing. Verify it in this session against the real system or its source, or say you do not know.
+- Label claims CONFIRMED (checked this session), ASSUMED (reasoned, not checked) or UNKNOWN.
+- A search that finds nothing is a fact about the search. Check that the search could have found it.
+- A failed hypothesis is dead. Get the raw data instead of re-asserting the guess.

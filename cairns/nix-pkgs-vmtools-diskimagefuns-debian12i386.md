@@ -1,0 +1,49 @@
++++
+name = "nix-pkgs-vmtools-diskimagefuns-debian12i386"
+description = "pkgs.vmTools.diskImageFuns.debian12i386 -- debian12i386 pkgs.vmTools.diskImageFuns.debian12i386 Docs pulled from | This Revision | 16 minutes ago Applied 2 times Contribute Enhance the ecosystem with your expertise!"
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-noogle", "pkgs-vmtools-diskimagefuns-debian12i386"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+# pkgs.vmTools.diskImageFuns.debian12i386
+
+source: https://noogle.dev/f/pkgs/vmTools/diskImageFuns/debian12i386/ (fetched 2026-12-08T04:11:07Z, noogle's nixpkgs master, not the pin this reference was generated from)
+
+### debian12i386
+
+## pkgs.vmTools.diskImageFuns.debian12i386
+
+Docs pulled from | This Revision | 16 minutes ago
+
+###### Applied 2 times
+
+Contribute
+
+Enhance the ecosystem with your expertise! Contribute to fill the gaps in documentation. Your input can make a difference.
+
+-
+
+Write API documentation for this function
+
+Learn how to write documentation
+
+-
+
+Improve position tracking
+
+Contribute to Noogle
+
+##### Noogle detected
+
+### Implementation
+
+The following is the current implementation of this function.
+
+```
+as2:
+      makeImageFromDebDist (as // as2)
+
+```

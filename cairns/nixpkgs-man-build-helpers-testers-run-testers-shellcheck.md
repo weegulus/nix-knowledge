@@ -1,0 +1,42 @@
++++
+name = "nixpkgs-man-build-helpers-testers-run-testers-shellcheck"
+description = "nixpkgs manual, build-helpers/testers.chapter.md: Run `testers.shellcheck` -- A single script"
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/doc/build-helpers/testers.chapter.md`
+
+# Run `testers.shellcheck`
+
+A single script
+
+```nix
+testers.shellcheck {
+  name = "script";
+  src = ./script.sh;
+}
+```
+
+Multiple files
+
+```nix
+let
+  inherit (lib) fileset;
+in
+testers.shellcheck {
+  name = "nixbsd-activate";
+  src = fileset.toSource {
+    root = ./.;
+    fileset = fileset.unions [
+      ./lib.sh
+      ./nixbsd-activate
+    ];
+  };
+}
+```
+
+:::

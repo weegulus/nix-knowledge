@@ -1,0 +1,20 @@
+---
+source: cairns/nix-alt-lead-nervosys-botnix.md
+tags: [nix-ref-generated, nix-ref-alt, nix-alternative, unconfirmed]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> nervosys/Botnix -- UNCONFIRMED lead from the alt discovery: (new location): 404. Only BotnixOld is confirmed.
+
+# nervosys/Botnix (UNCONFIRMED)
+
+from reports/alt-discovery.md, Unconfirmed leads: no live source confirmed it.
+
+13. **nervosys/Botnix** (new location): 404. Only BotnixOld is confirmed.
+
+## Related cairns
+
+- [[nix-reference]]
+- [[nix-implementations]]

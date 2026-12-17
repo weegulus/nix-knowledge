@@ -1,0 +1,79 @@
+---
+source: cairns/nix-fetcher-path.md
+tags: [nix-ref-generated, nix-ref-fetcher, fetcher-path]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> fetchTree / flake ref type path
+
+# fetcher type: path
+
+`builtins.fetchTree { type = "path"; ... }` and the `path:` flake ref scheme.
+
+## availability
+
+| implementation | status |
+|---|---|
+| nix 2.35.6+jobserver (live) | yes |
+| nix 2.36.0 | yes |
+| determinate 3.24.5-main.59ec5e4 | yes |
+| lix 2.95.4 | not dumped |
+| lix 2.96.0 | not dumped |
+| manix 2.37.0pre-5cc4538 | yes |
+| nixdram 2.36.0-4 | yes |
+| nixsuper 2.35.0pre-b327961 | yes |
+
+## attributes (nix 2.35.6+jobserver (live))
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required): 
+
+## attributes (nix 2.36.0)
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required): 
+
+## attributes (determinate 3.24.5-main.59ec5e4)
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required): 
+
+## attributes (manix 2.37.0pre-5cc4538)
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required): 
+
+## attributes (nixdram 2.36.0-4)
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required): 
+
+## attributes (nixsuper 2.35.0pre-b327961)
+
+- `lastModified` (String, required): 
+- `narHash` (String, required): 
+- `path` (String, required): 
+- `rev` (String, required): 
+- `revCount` (String, required):
+
+## Related cairns
+
+- [[nix-reference]]
+- [[nix-builtin-fetchtree]]

@@ -1,0 +1,15 @@
++++
+name = "nixsuper-man-protocols-nix-cache-info-priority"
+description = "nixsuper 2.35.0pre-b327961 manual, protocols/nix-cache-info.md: `Priority` -- Integer."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/qxln0kp6mi6v66958ipwdc9fcf47h8n7-source/doc/manual/source/protocols/nix-cache-info.md`
+
+### `Priority`
+
+Integer. Sets the default for [`priority`](https://nix.dev/manual/nix/latest/store/types/http-binary-cache-store.html#store-http-binary-cache-store-priority).

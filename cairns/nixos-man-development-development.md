@@ -1,0 +1,16 @@
++++
+name = "nixos-man-development-development"
+description = "NixOS manual, development/development.md: Contributing -- These chapters describe how you can modify and extend NixOS."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/nixos/doc/manual/development/development.md`
+url: https://nixos.org/manual/nixos/unstable/#ch-development
+
+# Contributing {#ch-development}
+
+These chapters describe how you can modify and extend NixOS.

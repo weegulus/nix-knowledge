@@ -1,0 +1,53 @@
+---
+source: cairns/nix-pkgs-vmtools-diskimageextrafuns-debian13i386.md
+tags: [nix-ref-generated, nix-ref-noogle, pkgs-vmtools-diskimageextrafuns-debian13i386]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> pkgs.vmTools.diskImageExtraFuns.debian13i386 -- debian13i386 pkgs.vmTools.diskImageExtraFuns.debian13i386 Docs pulled from | This Revision | 16 minutes ago Applied 2 times Contribute Enhance the ecosystem with your expertise!
+
+# pkgs.vmTools.diskImageExtraFuns.debian13i386
+
+source: https://noogle.dev/f/pkgs/vmTools/diskImageExtraFuns/debian13i386/ (fetched 2026-12-08T04:10:45Z, noogle's nixpkgs master, not the pin this reference was generated from)
+
+### debian13i386
+
+## pkgs.vmTools.diskImageExtraFuns.debian13i386
+
+Docs pulled from | This Revision | 16 minutes ago
+
+###### Applied 2 times
+
+Contribute
+
+Enhance the ecosystem with your expertise! Contribute to fill the gaps in documentation. Your input can make a difference.
+
+-
+
+Write API documentation for this function
+
+Learn how to write documentation
+
+-
+
+Improve position tracking
+
+Contribute to Noogle
+
+##### Noogle detected
+
+### Implementation
+
+The following is the current implementation of this function.
+
+```
+extraPackages:
+    f { inherit extraPackages; }
+
+```
+
+## Related cairns
+
+- [[nix-reference]]

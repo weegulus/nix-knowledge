@@ -1,0 +1,14 @@
++++
+name = "nixpkgs-man-languages-frameworks-hy"
+description = "nixpkgs manual, languages-frameworks/hy.section.md: Installation -- Installation"
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/doc/languages-frameworks/hy.section.md`
+url: https://nixos.org/manual/nixpkgs/unstable/#ssec-hy-installation
+
+## Installation {#ssec-hy-installation}

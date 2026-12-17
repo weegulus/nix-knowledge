@@ -1,0 +1,730 @@
++++
+name = "nix-xp-nix-command"
+description = "experimental feature nix-command -- Enable the new `nix` subcommands."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-xp", "xp-nix-command"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+# experimental feature: nix-command
+
+enable with `experimental-features = nix-command` (or `extra-experimental-features`) in nix.conf.
+
+## availability
+
+| implementation | known feature |
+|---|---|
+| nix 2.35.6+jobserver (live) | yes |
+| nix 2.36.0 | yes |
+| determinate 3.24.5-main.59ec5e4 | no |
+| lix 2.95.4 | yes |
+| lix 2.96.0 | yes |
+| manix 2.37.0pre-5cc4538 | yes |
+| nixdram 2.36.0-4 | yes |
+| nixsuper 2.35.0pre-b327961 | yes |
+
+## doc (nix 2.35.6+jobserver (live), nix 2.36.0, manix 2.37.0pre-5cc4538, nixdram 2.36.0-4, nixsuper 2.35.0pre-b327961)
+
+Enable the new `nix` subcommands. See the manual on
+[`nix`](https://nix.dev/manual/nix/latest/command-ref/new-cli/nix.html) for details.
+
+
+Refer to [nix-command tracking issue](https://github.com/NixOS/nix/milestone/28) for feature tracking.
+
+## doc (lix 2.95.4, lix 2.96.0)
+
+Enable the new `nix` subcommands. See the manual on
+[`nix`](https://docs.lix.systems/manual/lix/stable/command-ref/new-cli/nix.html) for details.
+
+## what it gates
+
+### nix 2.35.6+jobserver (live)
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix env shell`
+- command `nix env`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch-inputs`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix formatter build`
+- command `nix formatter run`
+- command `nix formatter`
+- command `nix hash convert`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar pack`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile add`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry resolve`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store add`
+- command `nix store build-trace info`
+- command `nix store build-trace`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store info`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+
+### nix 2.36.0
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix env shell`
+- command `nix env`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch-inputs`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix formatter build`
+- command `nix formatter run`
+- command `nix formatter`
+- command `nix hash convert`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar pack`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile add`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry resolve`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store add`
+- command `nix store build-trace delete`
+- command `nix store build-trace info`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store info`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix version`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+
+### lix 2.95.4
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile install`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix realisation info`
+- command `nix realisation`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix shell`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store ping`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+- setting `bash-prompt-prefix`
+- setting `bash-prompt-suffix`
+- setting `bash-prompt`
+
+### lix 2.96.0
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile install`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix shell`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store ping`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+- setting `bash-prompt-prefix`
+- setting `bash-prompt-suffix`
+- setting `bash-prompt`
+
+### manix 2.37.0pre-5cc4538
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix env shell`
+- command `nix env`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch-inputs`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix formatter build`
+- command `nix formatter run`
+- command `nix formatter`
+- command `nix hash convert`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar pack`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile add`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry resolve`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store add`
+- command `nix store build-trace delete`
+- command `nix store build-trace info`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store info`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix system activate`
+- command `nix system apply`
+- command `nix system boot`
+- command `nix system build`
+- command `nix system`
+- command `nix version`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+
+### nixdram 2.36.0-4
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix env shell`
+- command `nix env`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch-inputs`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix formatter build`
+- command `nix formatter run`
+- command `nix formatter`
+- command `nix hash convert`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar pack`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile add`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry resolve`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store add`
+- command `nix store build-trace delete`
+- command `nix store build-trace info`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store info`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix version`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`
+
+### nixsuper 2.35.0pre-b327961
+
+- command `nix build`
+- command `nix bundle`
+- command `nix config show`
+- command `nix config`
+- command `nix copy`
+- command `nix daemon`
+- command `nix derivation add`
+- command `nix derivation show`
+- command `nix derivation`
+- command `nix develop`
+- command `nix edit`
+- command `nix env shell`
+- command `nix env`
+- command `nix eval`
+- command `nix flake archive`
+- command `nix flake check`
+- command `nix flake clone`
+- command `nix flake info`
+- command `nix flake init`
+- command `nix flake lock`
+- command `nix flake metadata`
+- command `nix flake new`
+- command `nix flake prefetch-inputs`
+- command `nix flake prefetch`
+- command `nix flake show`
+- command `nix flake update`
+- command `nix flake`
+- command `nix fmt`
+- command `nix formatter build`
+- command `nix formatter run`
+- command `nix formatter`
+- command `nix hash convert`
+- command `nix hash file`
+- command `nix hash path`
+- command `nix hash to-base16`
+- command `nix hash to-base32`
+- command `nix hash to-base64`
+- command `nix hash to-sri`
+- command `nix hash`
+- command `nix help-stores`
+- command `nix help`
+- command `nix home apply`
+- command `nix home build`
+- command `nix home`
+- command `nix inate`
+- command `nix key convert-secret-to-public`
+- command `nix key generate-secret`
+- command `nix key`
+- command `nix log`
+- command `nix nar cat`
+- command `nix nar dump-path`
+- command `nix nar ls`
+- command `nix nar pack`
+- command `nix nar`
+- command `nix path-info`
+- command `nix print-dev-env`
+- command `nix profile add`
+- command `nix profile diff-closures`
+- command `nix profile history`
+- command `nix profile list`
+- command `nix profile remove`
+- command `nix profile rollback`
+- command `nix profile upgrade`
+- command `nix profile wipe-history`
+- command `nix profile`
+- command `nix realisation info`
+- command `nix realisation`
+- command `nix registry add`
+- command `nix registry list`
+- command `nix registry pin`
+- command `nix registry remove`
+- command `nix registry resolve`
+- command `nix registry`
+- command `nix run`
+- command `nix search`
+- command `nix store add-file`
+- command `nix store add-path`
+- command `nix store add`
+- command `nix store cat`
+- command `nix store copy-log`
+- command `nix store copy-sigs`
+- command `nix store delete`
+- command `nix store diff-closures`
+- command `nix store dump-path`
+- command `nix store gc`
+- command `nix store info`
+- command `nix store ls`
+- command `nix store make-content-addressed`
+- command `nix store optimise`
+- command `nix store path-from-hash-part`
+- command `nix store prefetch-file`
+- command `nix store repair`
+- command `nix store sign`
+- command `nix store verify`
+- command `nix store`
+- command `nix system activate`
+- command `nix system apply`
+- command `nix system boot`
+- command `nix system build`
+- command `nix system`
+- command `nix why-depends`
+- global flag `--offline`
+- global flag `--print-build-logs`
+- global flag `--refresh`

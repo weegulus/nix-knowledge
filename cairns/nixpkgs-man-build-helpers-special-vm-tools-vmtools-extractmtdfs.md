@@ -1,0 +1,16 @@
++++
+name = "nixpkgs-man-build-helpers-special-vm-tools-vmtools-extractmtdfs"
+description = "nixpkgs manual, build-helpers/special/vm-tools.section.md: `vmTools.extractMTDfs` -- Like , but it makes use of a Memory Technology Device (MTD)."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/doc/build-helpers/special/vm-tools.section.md`
+url: https://nixos.org/manual/nixpkgs/unstable/#vm-tools-extractMTDfs
+
+## `vmTools.extractMTDfs` {#vm-tools-extractMTDfs}
+
+Like [](#vm-tools-extractFs), but it makes use of a [Memory Technology Device (MTD)](https://en.wikipedia.org/wiki/Memory_Technology_Device).

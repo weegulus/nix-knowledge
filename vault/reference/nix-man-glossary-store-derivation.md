@@ -1,0 +1,25 @@
+---
+source: cairns/nix-man-glossary-store-derivation.md
+tags: [nix-ref-generated, nix-ref-manual]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> nix 2.35.6+jobserver (live) glossary: store-derivation -- A [derivation] represented as a [store object].
+
+# glossary: store-derivation
+
+source: `/nix/store/zqzyaq01d4paz8gp3xnlzldwmagc33qq-source/doc/manual/source/glossary.md`
+
+- [store derivation]{#gloss-store-derivation}
+
+  A [derivation] represented as a [store object].
+
+  See [Store Derivation](https://nix.dev/manual/nix/latest/store/derivation/index.html#store-derivation) for details.
+
+  [store derivation]: #gloss-store-derivation
+
+## Related cairns
+
+- [[nix-reference]]

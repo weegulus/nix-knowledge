@@ -1,0 +1,16 @@
++++
+name = "nixpkgs-man-build-helpers-testers"
+description = "nixpkgs manual, build-helpers/testers.chapter.md: Testers -- This chapter describes several testing builders which are available in the `testers` namespace."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/doc/build-helpers/testers.chapter.md`
+url: https://nixos.org/manual/nixpkgs/unstable/#chap-testers
+
+# Testers {#chap-testers}
+
+This chapter describes several testing builders which are available in the `testers` namespace.

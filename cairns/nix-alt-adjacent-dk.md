@@ -1,0 +1,15 @@
++++
+name = "nix-alt-adjacent-dk"
+description = "dk -- adjacent to Nix, not a fork or reimplementation: https://github.com/diskuv/dk. \"Windows-friendly, Nix-like build system\" (HN). Last commit 2026-10-26."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-alt", "nix-alternative", "nix-adjacent"]
+related = ["nix-reference", "nix-implementations"]
+status = "active"
+verified = "2026-12-08"
++++
+
+# dk (adjacent, not counted)
+
+from reports/alt-discovery.md, Appendix A: fetched live by the discovery agent, but not a reimplementation or fork of Nix/NixOS/nixpkgs.
+
+**dk:** https://github.com/diskuv/dk. "Windows-friendly, Nix-like build system" (HN). Last commit 2026-10-26.

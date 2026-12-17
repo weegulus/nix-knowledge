@@ -1,0 +1,40 @@
+---
+source: cairns/nix-release-determinate-3-20-0.md
+tags: [nix-ref-generated, nix-ref-manual, release-3-20-0]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> determinate 3.24.5-main.59ec5e4 release notes 3.20.0 -- * Based on upstream Nix 2.34.6.
+
+# Release 3.20.0 (2026-05-07)
+
+source: `/nix/store/4c1m52651zhm25g15gs4qm1s8zfq0l4r-source/doc/manual/source/release-notes-determinate/v3.20.0.md`
+
+# Release 3.20.0 (2026-05-07)
+
+* Based on [upstream Nix 2.34.6](../release-notes/rl-2.34.md).
+
+## Support resuming from binary caches that don't support ranged requests
+
+Previously, Nix would just fail a download if something happened in the TCP or TLS layer, meaning a flaky proxy could fail to download a store path and fall back to building, when a retry might have not been flaky.
+
+Now, Determinate Nix will retry these failed substitutions, so you don't have to waste time building something that was cached but some proxy decided to cut you off early.
+
+PR: [DeterminateSystems/nix-src#445](https://github.com/DeterminateSystems/nix-src/pull/445)
+
+## Add a session ID to JSON log messages
+
+Determinate Nix now includes a freeform string session ID (`sid`) in its JSON log messages, which allows a anything that consumes these log messages to see which messages belong to the same session.
+
+By default, every Nix command invocation is its own session, but you can use the `session-id` setting to give a group of invocations the same session (otherwise, a random UUIDv7 like `019e037b-f603-7443-8071-cfd8585ec8c6` is set as the session ID).
+
+PR: [DeterminateSystems/nix-src#440](https://github.com/DeterminateSystems/nix-src/pull/440)
+
+
+**Full Changelog**: [v3.19.1...v3.20.0](https://github.com/DeterminateSystems/nix-src/compare/v3.19.1...v3.20.0)
+
+## Related cairns
+
+- [[nix-reference]]

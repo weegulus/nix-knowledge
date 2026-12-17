@@ -1,0 +1,15 @@
++++
+name = "nixpkgs-man-styleguide"
+description = "nixpkgs manual, styleguide.md: Style guide -- Use this page as a reference and style guide for our internal and external documentation."
+type = "reference"
+tags = ["nix-ref-generated", "nix-ref-manual"]
+related = ["nix-reference"]
+status = "active"
+verified = "2026-12-08"
++++
+
+source: `/nix/store/xpjy18nhr4hlc8raq6d2jj9gl6nvv3sc-source/doc/styleguide.md`
+
+# Style guide
+
+Use this page as a reference and style guide for our internal and external documentation.

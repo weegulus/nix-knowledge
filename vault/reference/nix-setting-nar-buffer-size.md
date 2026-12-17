@@ -1,0 +1,34 @@
+---
+source: cairns/nix-setting-nar-buffer-size.md
+tags: [nix-ref-generated, nix-ref-setting, setting-nar-buffer-size]
+type: reference
+status: active
+verified: 2026-12-08
+---
+
+> nix.conf setting nar-buffer-size -- Maximum size of NARs before spilling them to disk.
+
+# nix.conf: nar-buffer-size
+
+`nar-buffer-size = ...` in nix.conf, `--nar-buffer-size` / `--option nar-buffer-size ...` on the command line.
+
+## availability and default
+
+| implementation | present | default | experimental feature |
+|---|---|---|---|
+| nix 2.35.6+jobserver (live) | yes | `33554432` |  |
+| nix 2.36.0 | yes | `33554432` |  |
+| determinate 3.24.5-main.59ec5e4 | yes | `33554432` |  |
+| lix 2.95.4 | yes | `33554432` |  |
+| lix 2.96.0 | yes | `33554432` |  |
+| manix 2.37.0pre-5cc4538 | yes | `33554432` |  |
+| nixdram 2.36.0-4 | yes | `33554432` |  |
+| nixsuper 2.35.0pre-b327961 | yes | `33554432` |  |
+
+## doc (nix 2.35.6+jobserver (live), nix 2.36.0, determinate 3.24.5-main.59ec5e4, lix 2.95.4, lix 2.96.0, manix 2.37.0pre-5cc4538, nixdram 2.36.0-4, nixsuper 2.35.0pre-b327961)
+
+Maximum size of NARs before spilling them to disk.
+
+## Related cairns
+
+- [[nix-reference]]
